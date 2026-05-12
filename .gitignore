@@ -1,0 +1,39 @@
+```
+# Dependencies
+vendor/
+
+# Logs and temp files
+*.log
+*.tmp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Build artifacts
+dist/
+build/
+*.pyc
+__pycache__/
+
+# Cache directories
+.cache/
+.coverage
+coverage/
+htmlcov/
+
+# Database dump files
+*.sql.bak
+*.dump
+```
