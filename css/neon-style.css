@@ -1,0 +1,391 @@
+/* 
+ * Neon Dance Festival - Основной стиль
+ * Неоновый дизайн с яркими акцентами
+ */
+
+:root {
+    --neon-pink: #ff4d6d;
+    --neon-blue: #00f5ff;
+    --neon-purple: #bd00ff;
+    --neon-green: #00ff88;
+    --dark-bg: #0a0a0f;
+    --card-bg: #12121a;
+    --text-primary: #ffffff;
+    --text-secondary: #b0b0b0;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: var(--dark-bg);
+    color: var(--text-primary);
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+/* Анимация неонового свечения */
+@keyframes neonPulse {
+    0%, 100% {
+        text-shadow: 
+            0 0 5px var(--neon-pink),
+            0 0 10px var(--neon-pink),
+            0 0 20px var(--neon-pink),
+            0 0 40px var(--neon-pink);
+    }
+    50% {
+        text-shadow: 
+            0 0 10px var(--neon-pink),
+            0 0 20px var(--neon-pink),
+            0 0 40px var(--neon-pink),
+            0 0 80px var(--neon-pink);
+    }
+}
+
+@keyframes neonPulseBlue {
+    0%, 100% {
+        box-shadow: 
+            0 0 5px var(--neon-blue),
+            0 0 10px var(--neon-blue),
+            0 0 20px var(--neon-blue);
+    }
+    50% {
+        box-shadow: 
+            0 0 10px var(--neon-blue),
+            0 0 20px var(--neon-blue),
+            0 0 40px var(--neon-blue);
+    }
+}
+
+/* Навигация */
+.navbar {
+    background: rgba(18, 18, 26, 0.95) !important;
+    backdrop-filter: blur(10px);
+    border-bottom: 2px solid var(--neon-pink);
+    box-shadow: 0 0 20px rgba(255, 77, 109, 0.3);
+}
+
+.navbar-brand {
+    font-weight: 700;
+    font-size: 1.5rem;
+    color: var(--neon-pink) !important;
+    animation: neonPulse 2s ease-in-out infinite;
+}
+
+.nav-link {
+    color: var(--text-primary) !important;
+    transition: all 0.3s ease;
+    position: relative;
+}
+
+.nav-link:hover {
+    color: var(--neon-blue) !important;
+    text-shadow: 0 0 10px var(--neon-blue);
+}
+
+.nav-link.active {
+    color: var(--neon-pink) !important;
+}
+
+/* Кнопки */
+.btn-neon {
+    background: transparent;
+    border: 2px solid var(--neon-pink);
+    color: var(--neon-pink);
+    padding: 10px 30px;
+    border-radius: 50px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.btn-neon:hover {
+    background: var(--neon-pink);
+    color: white;
+    box-shadow: 
+        0 0 10px var(--neon-pink),
+        0 0 20px var(--neon-pink),
+        0 0 40px var(--neon-pink);
+}
+
+.btn-neon-blue {
+    border-color: var(--neon-blue);
+    color: var(--neon-blue);
+}
+
+.btn-neon-blue:hover {
+    background: var(--neon-blue);
+    color: var(--dark-bg);
+    box-shadow: 
+        0 0 10px var(--neon-blue),
+        0 0 20px var(--neon-blue),
+        0 0 40px var(--neon-blue);
+}
+
+.btn-neon-purple {
+    border-color: var(--neon-purple);
+    color: var(--neon-purple);
+}
+
+.btn-neon-purple:hover {
+    background: var(--neon-purple);
+    color: white;
+    box-shadow: 
+        0 0 10px var(--neon-purple),
+        0 0 20px var(--neon-purple),
+        0 0 40px var(--neon-purple);
+}
+
+/* Карточки */
+.card {
+    background: var(--card-bg);
+    border: 1px solid rgba(255, 77, 109, 0.2);
+    border-radius: 15px;
+    box-shadow: 0 0 20px rgba(255, 77, 109, 0.1);
+    transition: all 0.3s ease;
+    overflow: hidden;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    border-color: var(--neon-pink);
+    box-shadow: 
+        0 0 30px rgba(255, 77, 109, 0.3),
+        0 10px 40px rgba(0, 0, 0, 0.4);
+}
+
+.card-header {
+    background: linear-gradient(135deg, rgba(255, 77, 109, 0.1), rgba(189, 0, 255, 0.1));
+    border-bottom: 1px solid rgba(255, 77, 109, 0.3);
+    font-weight: 600;
+}
+
+/* Формы */
+.form-control, .form-select {
+    background: rgba(18, 18, 26, 0.8);
+    border: 1px solid rgba(255, 77, 109, 0.3);
+    color: var(--text-primary);
+    border-radius: 10px;
+    padding: 12px 15px;
+    transition: all 0.3s ease;
+}
+
+.form-control:focus, .form-select:focus {
+    background: rgba(18, 18, 26, 1);
+    border-color: var(--neon-pink);
+    box-shadow: 0 0 15px rgba(255, 77, 109, 0.3);
+    color: var(--text-primary);
+}
+
+.form-label {
+    color: var(--neon-blue);
+    font-weight: 500;
+    margin-bottom: 8px;
+}
+
+/* Заголовки */
+h1, h2, h3, h4, h5, h6 {
+    color: var(--text-primary);
+}
+
+.neon-title {
+    color: var(--neon-pink);
+    text-shadow: 
+        0 0 5px var(--neon-pink),
+        0 0 10px var(--neon-pink),
+        0 0 20px var(--neon-pink);
+    animation: neonPulse 2s ease-in-out infinite;
+}
+
+.neon-title-blue {
+    color: var(--neon-blue);
+    text-shadow: 
+        0 0 5px var(--neon-blue),
+        0 0 10px var(--neon-blue),
+        0 0 20px var(--neon-blue);
+}
+
+/* Hero секция */
+.hero-section {
+    background: linear-gradient(135deg, rgba(10, 10, 15, 0.9), rgba(18, 18, 26, 0.9)),
+                url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><circle cx="50" cy="50" r="40" fill="none" stroke="%23ff4d6d" stroke-width="0.5" opacity="0.3"/></svg>');
+    background-size: cover;
+    background-position: center;
+    min-height: 80vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.hero-section::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: radial-gradient(circle at 20% 50%, rgba(255, 77, 109, 0.15), transparent 50%),
+                radial-gradient(circle at 80% 80%, rgba(0, 245, 255, 0.15), transparent 50%);
+    pointer-events: none;
+}
+
+/* Статусы */
+.badge-status-pending {
+    background: rgba(255, 193, 7, 0.2);
+    color: #ffc107;
+    border: 1px solid #ffc107;
+    box-shadow: 0 0 10px rgba(255, 193, 7, 0.3);
+}
+
+.badge-status-approved {
+    background: rgba(0, 255, 136, 0.2);
+    color: var(--neon-green);
+    border: 1px solid var(--neon-green);
+    box-shadow: 0 0 10px rgba(0, 255, 136, 0.3);
+}
+
+.badge-status-rejected {
+    background: rgba(255, 77, 109, 0.2);
+    color: var(--neon-pink);
+    border: 1px solid var(--neon-pink);
+    box-shadow: 0 0 10px rgba(255, 77, 109, 0.3);
+}
+
+/* Галерея */
+.gallery-item {
+    position: relative;
+    border-radius: 15px;
+    overflow: hidden;
+    border: 2px solid rgba(255, 77, 109, 0.3);
+    transition: all 0.3s ease;
+}
+
+.gallery-item:hover {
+    border-color: var(--neon-pink);
+    box-shadow: 0 0 30px rgba(255, 77, 109, 0.4);
+    transform: scale(1.02);
+}
+
+/* Таблицы */
+.table {
+    color: var(--text-primary);
+}
+
+.table-dark {
+    --bs-table-bg: var(--card-bg);
+    --bs-table-border-color: rgba(255, 77, 109, 0.2);
+}
+
+.table-hover tbody tr:hover {
+    background: rgba(255, 77, 109, 0.1);
+}
+
+/* Футер */
+.footer {
+    background: var(--card-bg);
+    border-top: 2px solid var(--neon-purple);
+    padding: 40px 0;
+    margin-top: 60px;
+}
+
+/* Анимация появления */
+.fade-in {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all 0.6s ease;
+}
+
+.fade-in.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Скроллбар */
+::-webkit-scrollbar {
+    width: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background: var(--dark-bg);
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--neon-pink);
+    border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: var(--neon-blue);
+}
+
+/* Модальные окна */
+.modal-content {
+    background: var(--card-bg);
+    border: 1px solid var(--neon-pink);
+    box-shadow: 0 0 40px rgba(255, 77, 109, 0.3);
+}
+
+.modal-header {
+    border-bottom: 1px solid rgba(255, 77, 109, 0.3);
+}
+
+.modal-footer {
+    border-top: 1px solid rgba(255, 77, 109, 0.3);
+}
+
+.btn-close {
+    filter: invert(1);
+}
+
+/* Уведомления */
+.alert-neon {
+    background: rgba(18, 18, 26, 0.95);
+    border: 1px solid var(--neon-pink);
+    color: var(--text-primary);
+    box-shadow: 0 0 20px rgba(255, 77, 109, 0.3);
+}
+
+/* Разделители */
+.neon-divider {
+    height: 2px;
+    background: linear-gradient(90deg, transparent, var(--neon-pink), transparent);
+    border: none;
+    margin: 30px 0;
+    box-shadow: 0 0 10px var(--neon-pink);
+}
+
+/* Динамические элементы формы */
+.dynamic-field {
+    animation: slideIn 0.3s ease;
+}
+
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateX(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+/* Адаптивность */
+@media (max-width: 768px) {
+    .hero-section {
+        min-height: 60vh;
+    }
+    
+    .neon-title {
+        font-size: 1.8rem;
+    }
+}
