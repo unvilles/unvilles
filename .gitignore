@@ -1,39 +1,37 @@
 ```
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+
 # Dependencies
 vendor/
+node_modules/
 
 # Logs and temp files
 *.log
 *.tmp
+*.swp
 
 # Environment
 .env
 .env.local
 *.env.*
 
-# Editor/IDE files
+# Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
-# OS generated files
+# OS specific
 .DS_Store
 Thumbs.db
 
-# Build artifacts
-dist/
-build/
-*.pyc
-__pycache__/
-
-# Cache directories
-.cache/
-.coverage
+# Coverage reports
 coverage/
 htmlcov/
+.coverage
 
-# Database dump files
-*.sql.bak
-*.dump
+# Build directories
+dist/
+build/
+target/
 ```

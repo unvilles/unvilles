@@ -12,8 +12,9 @@ define('DB_CHARSET', 'utf8mb4');
 /**
  * Application Settings
  */
-define('SITE_NAME', 'Dance Festival Portal');
+define('SITE_NAME', 'Портал Танцевальных Фестивалей');
 define('SITE_URL', 'http://localhost');
+define('DEFAULT_LANG', 'ru');
 
 /**
  * Session Configuration
@@ -21,6 +22,22 @@ define('SITE_URL', 'http://localhost');
 ini_set('session.cookie_httponly', 1);
 ini_set('session.use_strict_mode', 1);
 session_start();
+
+// Load language
+if (!isset($_SESSION['lang'])) {
+    $_SESSION['lang'] = DEFAULT_LANG;
+}
+
+$lang = [];
+$langFile = __DIR__ . '/lang/' . $_SESSION['lang'] . '.php';
+if (file_exists($langFile)) {
+    $lang = require $langFile;
+}
+
+function t($key, $default = '') {
+    global $lang;
+    return isset($lang[$key]) ? $lang[$key] : $default;
+}
 
 /**
  * Database Connection Class

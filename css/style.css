@@ -407,12 +407,34 @@ footer {
     background: #333;
     color: var(--white);
     padding: 2rem 0;
-    margin-top: 3rem;
+    margin-top: auto;
     text-align: center;
 }
 
 footer p {
     opacity: 0.8;
+}
+
+/* Admin link highlight */
+.admin-link {
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.admin-link:hover {
+    background: rgba(255, 255, 255, 0.3) !important;
+}
+
+/* Page wrapper to push footer to bottom only when content is short */
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+main {
+    flex: 1;
 }
 
 /* Responsive Design */

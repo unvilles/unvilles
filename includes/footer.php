@@ -2,7 +2,7 @@
 
     <footer>
         <div class="container">
-            <p>&copy; <?php echo date('Y'); ?> Dance Festival Portal. All rights reserved.</p>
+            <p>&copy; <?php echo date('Y'); ?> <?php echo SITE_NAME; ?>. <?php echo t('all_rights_reserved', 'Все права защищены'); ?>.</p>
         </div>
     </footer>
 
