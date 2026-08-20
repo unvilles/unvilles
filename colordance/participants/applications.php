@@ -3,7 +3,7 @@
  * Страница подачи и управления заявками для участника
  */
 
-require_once 'includes/config.php';
+require_once '../includes/config.php';
 requireRole('participant');
 
 $pdo = getDbConnection();

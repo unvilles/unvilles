@@ -3,7 +3,7 @@
  * Страница просмотра и управления расписанием для судьи
  */
 
-require_once 'includes/config.php';
+require_once '../includes/config.php';
 requireRole('judge');
 
 $pdo = getDbConnection();
