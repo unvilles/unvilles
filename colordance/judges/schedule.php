@@ -39,7 +39,7 @@ $stmt = $pdo->query("SELECT id, name FROM festivals WHERE status = 'active'");
 $festivals = $stmt->fetchAll();
 
 $pageTitle = 'Судейство - ColorDance';
-include 'includes/header.php';
+include '../includes/header.php';
 ?>
 
 <div class="container">
@@ -111,4 +111,4 @@ include 'includes/header.php';
     <?php endif; ?>
 </div>
 
-<?php include 'includes/footer.php'; ?>
+<?php include '../includes/footer.php'; ?>

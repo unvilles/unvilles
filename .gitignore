@@ -1,3 +1,3 @@
-(colordance/admin/dashboard.php, colordance/judges/schedule.php, colordance/participants/applications.php are all source code files - no build artifacts, dependencies, or temp files in the changes)
+The modified files are all PHP source files (.php) which are legitimate source code files that should not be ignored. No build artifacts, dependencies, or temporary files are present in the changeset.
 
-(empty)
+(empty — output nothing)

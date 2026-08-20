@@ -19,7 +19,7 @@ $stmt = $pdo->query("SELECT * FROM festivals WHERE status = 'active' AND end_dat
 $festivals = $stmt->fetchAll();
 
 $pageTitle = 'Мои заявки - ColorDance';
-include 'includes/header.php';
+include '../includes/header.php';
 ?>
 
 <div class="container">
@@ -260,4 +260,4 @@ window.onclick = function(event) {
 }
 </script>
 
-<?php include 'includes/footer.php'; ?>
+<?php include '../includes/footer.php'; ?>

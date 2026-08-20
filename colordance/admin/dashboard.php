@@ -40,7 +40,7 @@ $stmt = $pdo->query("
 $recentApplications = $stmt->fetchAll();
 
 $pageTitle = 'Панель управления - ColorDance';
-include 'includes/header.php';
+include '../includes/header.php';
 ?>
 
 <div class="container">
@@ -158,4 +158,4 @@ include 'includes/header.php';
     </div>
 </div>
 
-<?php include 'includes/footer.php'; ?>
+<?php include '../includes/footer.php'; ?>
